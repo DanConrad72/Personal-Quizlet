@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Communications Prefinal Quiz </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h2>📘 Data Communications Prefinal Quiz</h2>
+    <div class="meta small">Good luck sa Exam!- Kuya Conrad</div>
+
+    <!-- Audio for score feedback -->
+    <audio id="lowAudio" preload="auto">
+      <source src="Rob_Deniel_performs__Ikaw_Sana__and__Nandito_Ako__LIVE_on_Wish_107.5(48k)_1.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="highAudio" preload="auto">
+      <source src="Green_Screen_Happy_Happy_Happy_Cat_Meme(48k).mp3" type="audio/mpeg">
+    </audio>
+
+    <form id="quizForm"></form>
+
+    <div class="nav-buttons">
+      <button type="button" id="prevBtn">Previous</button>
+      <button type="button" id="nextBtn">Next</button>
+      <button type="button" id="submitBtn">Submit Quiz</button>
+    </div>
+
+    <div id="result" class="result"></div>
+
+    <div id="audioUI" class="audio-controls">
+      <button id="playToggle">Play / Pause</button>
+      <a id="downloadLink" class="small" href="#" download>Download song</a>
+    </div>
+  </div>
+<!-- Celebration and fail popups -->
+<div id="popup" class="popup hidden"></div>
+<canvas id="confettiCanvas" class="hidden"></canvas>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
